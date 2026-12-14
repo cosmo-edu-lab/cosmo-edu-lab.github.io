@@ -14,10 +14,8 @@ Cosmo-Edu-Lab was born as an academic project, building on the collaboration bet
 	[Enrico Bertuzzo](https://unimore.unifind.cineca.it/resource/person/205539) — University of Modena and Reggio Emilia
 
 	[Guido Goldoni](https://unimore.unifind.cineca.it/get/person/014623) — University of Modena and Reggio Emilia
-	
-    [Eugenio Tufino](https://unimore.unifind.cineca.it/resource/person/283299) — University of Modena and Reggio Emilia
-	
-    [Eleonora Panini](mailto:eleonora.panini@unimore.it) — University of Modena and Reggio Emilia
+
+	[Eleonora Panini](mailto:eleonora.panini@unimore.it) — University of Modena and Reggio Emilia
 
 - ### Collaborators
 
